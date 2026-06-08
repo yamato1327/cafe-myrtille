@@ -7,7 +7,7 @@ The aesthetic should feel warm, rustic, European-Japanese, and personal — NOT 
 
 ---
 
-## Cafe Details (from original site)
+## Cafe Details
 
 | Info | Details |
 |------|---------|
@@ -16,34 +16,162 @@ The aesthetic should feel warm, rustic, European-Japanese, and personal — NOT 
 | Meaning | "Myrtille" = blueberry (French) |
 | Address | 東京都八王子市大和田町1-14-17 |
 | TEL/FAX | 042-642-7821 |
-| Hours | AM11:30 〜 PM5:00 |
+| Email | CafeMyrtille@outlook.jp |
+| Hours | AM11:30 〜 PM5:00 (17:00) |
 | Closed | 日曜・月曜・祝日 (Sun, Mon, Public Holidays) |
+| Parking | 1台分 (1 space available) |
 | Blog | https://trmyrtille.exblog.jp/ |
+| Instagram | Not yet active — placeholder to be added when ready |
 
-### Menu
-**Lunch Time: 11:30〜15:00**
-- スパイシーチキンカレー (Spicy Chicken Curry) — with salad & drink
-- 焼きハンバーグカレー (Grilled Hamburg Curry) — with salad & drink
-- Seasonal specials posted on the blog
+---
 
-**Sweets:**
-- 旬の素材を使った手作りスイーツ (Seasonal handmade sweets)
-- メイプルシフォンケーキ (Maple Chiffon Cake)
-- スノーボウル cookies
+## Menu
 
-**Tea Time: 14:00〜17:00**
-- Coffee: Specialty Horiguchi Coffee (堀口氏/珈琲工房ホリグチ) — new-crop beans from global farms
-- Tea: Sri Lankan pot-service tea — Dimbula (ディンブラ) & Ruhuna (ルフナ)
+### LUNCH (11:30〜15:00)
+All lunch items include a drink.
+
+**定番メニュー (Regular menu):**
+- スパイシーチキンカレー (Spicy Chicken Curry)
+- 焼きハンバーグカレー (Grilled Hamburg Curry)
+
+**期間限定メニュー (Seasonal/limited menu):**
+- タコライス (Taco Rice)
+- ホタテの軽いクリームライス (Light Scallop Cream Rice)
+- ロールキャベツ (Cabbage Roll)
+
+※ 最新のメニューはブログをご覧ください → **must link to blog**
+
+### CAKE
+- 季節に応じた自家製ケーキやデザートをご用意しております
+- Handmade seasonal cakes and desserts — changes with the season
+- Wide variety shown in the PDF: parfaits, roll cakes, chiffon cake, tarts, etc.
+
+### DRINK
+- **コーヒー:** 生豆のスペシャリストとして有名な堀口氏のお店（堀口珈琲工房）の豆を使用。
+  世界中の農園から収穫されたばかりのニュークロップ（新豆）を買い付けたコーヒーです。
+- **紅茶:** 味わい深く飽きのこないスリランカの紅茶。ポットサービスでたっぷりお飲みいただけます。
 
 ### Special Features
-- **Dog-friendly terrace/deck** — dogs welcome during walks!
+- **Dog-friendly terrace/deck** — デッキはワンちゃんOKです。お散歩の途中にティータイムはいかがですか？
 - **Mascot dog:** Moko (看板犬・モコ) — toy poodle
-- **Concerts:** Violin concerts and events on the anniversary and at Christmas
-- **Anniversary cakes:** Previously offered, currently discontinued (※現在は承っておりません)
+- **Events:** Concerts, flea markets, and various events — コンサートやフリーマーケットなど、色々なイベントを開催しております。
+  ※ 過去のイベントはブログをご覧ください → **must link to blog**
 
-### Access
-**By car:** Exit Hachioji IC (Chuo Expressway) → Route 16 bypass toward Yokohama → Turn left at Toyota dealership
-**By bus:** JR Hachioji Station North Exit or Keio Hachioji Station West Exit → Bus toward Toyota/Hino → Get off at 大和田2丁目 bus stop → 2-minute walk
+### Access Note
+- 臨時休業する事がありますのでブログをご覧ください (Temporary closures announced on blog) → **must link to blog**
+
+---
+
+## Owner's Layout Specification (from PDF, April 2026)
+
+This is the owner's own wireframe — follow this structure closely.
+
+### Navigation (top right or sticky top):
+MENU | DOG | EVENT | ACCESS | CONTACT | BLOG
+
+### Page Sections (in order, single-page scroll):
+
+**1. HERO**
+- Large full-width hero photo (the terrace view through arched windows is preferred by owner)
+- Café Myrtille title + カフェ・ミルティーユ subtitle below the hero image
+- Below the title: a horizontal strip of **5 sliding photos** (see slideshow spec below)
+
+**2. ABOUT (intro text)**
+- はじめまして。「カフェミルティーユ」です。小さなお店ですが、
+  緑に囲まれて、のんびり過ごしていただけるお店です。
+  ランチや自家製ケーキで心地良いひと時をお過ごしください。
+
+**3. LUNCH**
+- Section heading: LUNCH
+- Horizontal photo strip of lunch dishes (5 photos)
+- Two columns: 定番メニュー | 期間限定メニュー
+- Note: ※すべてのメニューにドリンクが付きます。
+- Blog link: ※ 最新のメニューはブログをご覧ください。
+
+**4. CAKE**
+- Section heading: CAKE
+- Horizontal photo strip of cakes/desserts (9 photos shown in PDF)
+- Note: ※ 季節に応じた自家製ケーキやデザートをご用意しております。
+
+**5. DRINK**
+- Section heading: DRINK
+- Coffee description (Horiguchi Coffee)
+- Tea description (Sri Lankan, pot service)
+
+**6. DOG**
+- Section heading: DOG
+- Moko photo (centered, with rough/vintage frame effect matching PDF)
+- Text: デッキはワンちゃんOKです / お散歩の途中にティータイムはいかがですか？
+
+**7. EVENT**
+- Section heading: EVENT
+- Horizontal photo strip of event photos (6 shown in PDF: concerts, belly dance, flea market, Christmas events)
+- Text: コンサートやフリーマーケットなど、色々なイベントを開催しております。
+- Blog link: ※ 過去のイベントはブログをご覧ください。
+
+**8. ACCESS**
+- Section heading: ACCESS
+- Embedded Google Maps (owner specifically requested this — see email request ②)
+- Their custom illustrated map image (from original site) alongside Google Maps
+- Address details
+
+**9. CONTACT**
+- Section heading: CONTACT
+- 営業時間: 11:30〜17:00
+- 住所: 東京都八王子市大和田町１－１４－１７
+- TEL: 042-642-7821
+- EMAIL: CafeMyrtille@outlook.jp
+- 駐車場: 1台分
+- 定休日: 日・月・祝日
+- Note: 臨時休業する事がありますのでブログをご覧ください → link to blog
+
+**10. BLOG**
+- Section heading: BLOG
+- Live RSS feed from https://trmyrtille.exblog.jp/
+- Link to full blog
+
+---
+
+## Owner's Specific Requests (from email, April 2026)
+
+### ① Hero Slideshow / Carousel
+The owner wants the homepage photos to **slide one by one** — a full auto-playing image carousel/slideshow.
+- Use Bootstrap 5's built-in Carousel component (data-bs-ride="carousel")
+- Auto-advance with a cross-fade or slide transition
+- The 5 photos in the bottom strip on the hero page should be the slides
+- Manual prev/next controls and dot indicators
+- Suggested hero slideshow images: interior, terrace, food, cake, exterior
+
+### ② Google Maps Embed
+- Embed a real Google Maps iframe in the ACCESS section
+- Address: 東京都八王子市大和田町1-14-17, Hachioji, Tokyo
+- To get the correct embed URL: search the address on Google Maps → Share → Embed a map → copy the iframe src
+- Replace the placeholder iframe src in the ACCESS section of index.html with the real embed URL
+
+### ③ All "See Blog" Links Must Actually Link to the Blog
+Every place on the site that says "ブログをご覧ください" MUST be a clickable link to:
+https://trmyrtille.exblog.jp/
+These appear in: Lunch section, Event section, Access/Contact section (临时休業 note)
+Use `target="_blank" rel="noopener"` so it opens in a new tab.
+
+### ④ Email Forwarding to Smartphone
+**This is NOT a website code task.** The owner wants emails sent to CafeMyrtille@outlook.jp
+to also arrive on their smartphone.
+**Instructions for the owner:**
+1. Open Outlook.jp (or the Outlook app) and sign in to CafeMyrtille@outlook.jp
+2. Go to Settings (gear icon) → View all Outlook settings → Mail → Forwarding
+3. Enable forwarding and enter their personal smartphone email address
+4. Save — all future emails will automatically arrive on both their computer and phone
+Alternatively: install the **Microsoft Outlook app** on their iPhone/Android and sign in
+with CafeMyrtille@outlook.jp — emails will push directly to the phone.
+
+### ⑤ Instagram (Future)
+The owner has not started Instagram yet. When they do, add an Instagram link/icon to the navbar
+and footer. Leave a placeholder comment in the code for now.
+```html
+<!-- Instagram: add link here when account is created -->
+<!-- <a href="https://www.instagram.com/HANDLE" target="_blank">Instagram</a> -->
+```
 
 ---
 
@@ -55,12 +183,13 @@ The aesthetic should feel warm, rustic, European-Japanese, and personal — NOT 
 | Styling | CSS3 + Bootstrap 5 (CDN) |
 | Scripting | Vanilla JavaScript (ES6+) + jQuery (CDN) |
 | Data fetching | AJAX (for blog RSS feed) |
+| Carousel/Slideshow | Bootstrap 5 Carousel (built-in, no extra library needed) |
 | Backend | **None** — 100% static, hosted on GitHub Pages |
 | Database | None needed |
 | Fonts | Google Fonts (Playfair Display, Lato, Noto Serif JP) |
 
-**Do NOT use:** React, Angular, Vue, MySQL, SASS/SCSS compiler, Flask (not needed), or any backend framework.
-**You MAY use:** Any JS/CSS library for non-core features (e.g., lightbox for gallery, AOS for scroll animations).
+**Do NOT use:** React, Angular, Vue, MySQL, SASS/SCSS compiler, Flask, or any backend framework.
+**You MAY use:** AOS for scroll animations, lightbox for gallery, any non-core JS/CSS library.
 
 ---
 
@@ -96,14 +225,17 @@ The aesthetic should feel warm, rustic, European-Japanese, and personal — NOT 
 
 ```
 index.html
-├── #hero          — Full-height hero with cafe photo + name + hours badge
-├── #about         — Story of the cafe, bilingual, "myrtille = blueberry"
-├── #menu          — Lunch / Sweets / Tea Time sections
+├── #hero          — Full-height hero with slideshow carousel + cafe name
+├── #about         — Intro text (はじめまして paragraph)
+├── #menu          — LUNCH (regular + seasonal) with photo strip
+├── #cake          — CAKE section with photo strip
+├── #drink         — DRINK section (coffee + tea)
 ├── #dog           — Dog-friendly deck, Moko the mascot
-├── #info          — Events (concerts), special notes
+├── #event         — Events (concerts, flea markets, etc.) + blog link
+├── #access        — Google Maps embed + illustrated map + directions
+├── #contact       — Address, hours, email, parking, closed days
 ├── #blog          — Latest posts from exblog (AJAX RSS feed)
-├── #access        — Address, directions, embedded Google Map
-└── footer         — Hours, phone, copyright
+└── footer         — Hours, phone, copyright, Instagram placeholder
 ```
 
 ---
@@ -112,17 +244,50 @@ index.html
 
 ```
 cafe-myrtille/
-├── CLAUDE.md          ← This file — always read before making changes
-├── index.html         ← Main (and only) HTML file
-├── CNAME              ← For GitHub Pages custom domain
+├── CLAUDE.md              ← This file — always read before making changes
+├── index.html             ← Main (and only) HTML file
+├── CNAME                  ← For GitHub Pages custom domain (cafe-myrtille.com)
+├── download-images.js     ← Script to download images from old site via browser DevTools
 ├── css/
-│   └── style.css      ← All custom styles
+│   └── style.css          ← All custom styles
 ├── js/
-│   ├── main.js        ← Language toggle, navbar, scroll effects
-│   └── blog-feed.js   ← AJAX fetcher for exblog RSS
-└── images/
-    └── (cafe photos — replace placeholder filenames when real images are provided)
+│   ├── main.js            ← Language toggle, navbar, scroll effects
+│   └── blog-feed.js       ← AJAX fetcher for exblog RSS
+└── images/                ← All images live flat in this folder (no subfolders)
+    ├── interior1.jpg      ← Interior shot 1 — use in hero slideshow + about section
+    ├── interior2.jpg      ← Interior shot 2 — use in hero slideshow
+    ├── patio.jpg          ← Terrace/patio view — use in hero slideshow
+    ├── outdoorseating.jpg ← Outdoor seating — use in hero slideshow / dog section
+    ├── tablesetting.jpg   ← Table setting / tea — use in hero slideshow / drink section
+    ├── house.jpg          ← Exterior of building — use in hero slideshow
+    ├── lunch1.jpg         ← Lunch photo 1 (use in LUNCH photo strip)
+    ├── lunch2.jpg         ← Lunch photo 2
+    ├── lunch3.jpg         ← Lunch photo 3
+    ├── lunch4.jpg         ← Lunch photo 4
+    ├── lunch5.jpg         ← Lunch photo 5
+    ├── desert1.jpg        ← Cake/dessert photo 1 (use in CAKE photo strip)
+    ├── desert2.jpg        ← Cake/dessert photo 2
+    ├── desert3.jpg        ← Cake/dessert photo 3
+    ├── desert4.jpg        ← Cake/dessert photo 4
+    ├── desert5.jpg        ← Cake/dessert photo 5
+    ├── desert6.jpg        ← Cake/dessert photo 6
+    ├── drink1.jpg         ← Drink photo 1 (use in DRINK section)
+    ├── drink2.jpg         ← Drink photo 2
+    ├── dog.jpg            ← Moko the mascot dog (use in DOG section)
+    ├── event1.jpg         ← Event photo 1 (use in EVENT photo strip)
+    ├── event2.jpg         ← Event photo 2
+    ├── event3.jpg         ← Event photo 3
+    ├── event4.jpg         ← Event photo 4
+    ├── event5.jpg         ← Event photo 5
+    └── event6.jpg         ← Event photo 6
 ```
+
+**Hero slideshow image order (5 slides):**
+1. `images/interior1.jpg`
+2. `images/patio.jpg`
+3. `images/tablesetting.jpg`
+4. `images/lunch1.jpg`
+5. `images/house.jpg`
 
 ---
 
@@ -132,29 +297,23 @@ cafe-myrtille/
 - A toggle button in the navbar switches all text to English
 - Implement using `data-jp` and `data-en` attributes on all text elements
 - jQuery reads the toggle state and swaps text accordingly
-- Example pattern:
-```html
-<p data-jp="ゆっくりしたお時間をお過ごしください。"
-   data-en="Please enjoy your time here."></p>
-```
-```js
-$('[data-jp]').text(function() { return $(this).data('jp'); }); // default
-// On toggle:
-$('[data-jp]').text(function() { return $(this).data(lang); });
-```
 
 ---
 
 ## Blog RSS Feed (AJAX)
 
 The blog lives at: https://trmyrtille.exblog.jp/
-The RSS feed URL is likely: https://trmyrtille.exblog.jp/index.xml
+The RSS feed URL is: https://trmyrtille.exblog.jp/index.xml
 
 **Important:** Direct browser AJAX requests to RSS feeds are blocked by CORS.
 Use the free RSS-to-JSON proxy: `https://api.rss2json.com/v1/api.json?rss_url=FEED_URL`
 
-See `js/blog-feed.js` for the implementation. Displays the 4 most recent posts as cards
-with the post title, date, and a short excerpt.
+See `js/blog-feed.js` for the implementation. Displays the 4 most recent posts as cards.
+
+**All "see blog" links throughout the site must use:**
+```html
+<a href="https://trmyrtille.exblog.jp/" target="_blank" rel="noopener">ブログをご覧ください</a>
+```
 
 ---
 
@@ -168,35 +327,28 @@ with the post title, date, and a short excerpt.
 
 ### Connecting the Custom Domain (cafe-myrtille.com)
 If they keep the domain registration (RECOMMENDED — only ~$10-15/year):
-1. In the `CNAME` file (already in this repo), write: `cafe-myrtille.com`
+1. In the `CNAME` file (already in this repo), it contains: `cafe-myrtille.com`
 2. In repo Settings → Pages → Custom domain: enter `cafe-myrtille.com`
-3. Log in to their domain registrar (whoever they pay each month)
-4. In DNS settings, add/update these **A records** pointing to GitHub Pages:
+3. Log in to their domain registrar and add these **A records**:
    ```
    185.199.108.153
    185.199.109.153
    185.199.110.153
    185.199.111.153
    ```
-5. Also add a **CNAME record**: `www` → `YOUR-USERNAME.github.io`
-6. DNS propagation takes up to 48 hours
-7. In GitHub Pages settings, check "Enforce HTTPS"
-
-Result: cafe-myrtille.com still works, but is now hosted for FREE on GitHub Pages.
-They only pay for the domain registration (~$10-15/year), not hosting.
+4. Also add a **CNAME record**: `www` → `YOUR-USERNAME.github.io`
+5. DNS propagation takes up to 48 hours
+6. In GitHub Pages settings, check "Enforce HTTPS"
 
 ---
 
 ## Domain Redirect: If They Let the Domain Expire
 
-> ⚠️ Once a domain expires and is not renewed, you lose all control over it.
-> There is NO automatic way to redirect traffic from an expired domain.
-> The domain may be purchased by someone else (domain squatters).
+> ⚠️ Once a domain expires, you lose all control over it. There is NO automatic redirect.
 
-**If they decide to let cafe-myrtille.com expire, do this BEFORE it expires:**
+**If they let cafe-myrtille.com expire, do this BEFORE it expires:**
 
-### Step 1 — While you still have server/domain access
-If they still have FTP/file access to the old server, upload a simple redirect page:
+### Step 1 — Upload a redirect page to the old server (while still accessible)
 ```html
 <!DOCTYPE html>
 <html>
@@ -209,29 +361,30 @@ If they still have FTP/file access to the old server, upload a simple redirect p
 </body>
 </html>
 ```
-This buys time while Google re-indexes the new URL.
 
-### Step 2 — Notify customers through the blog
-Post on https://trmyrtille.exblog.jp/ with the new website URL at least 1 month before the domain expires.
+### Step 2 — Post a notice on the blog (at least 1 month before expiry)
+Post on https://trmyrtille.exblog.jp/ with the new website URL.
 
 ### Step 3 — Google Search Console
-If the site is registered in Google Search Console, submit the new URL and request re-indexing.
-If not registered, skip this step — it will naturally re-index within weeks/months.
+If registered, submit the new URL and request re-indexing.
 
-### Step 4 — Social media / word of mouth
-Update any social profiles, Google Maps listing (if they have one), and restaurant review sites (Tabelog, etc.)
-with the new URL.
+### Step 4 — Update listings
+Update Google Maps listing, Tabelog, and any other restaurant review sites with the new URL.
 
-### Strongly Recommended Alternative
-**Keep the domain, cancel the hosting.** Domain registration is cheap (~1,500円/year).
-Hosting costs are what they're really paying for. GitHub Pages = free hosting. Best of both worlds.
+### Strongly Recommended
+**Keep the domain, cancel the hosting.** Domain ≈ ¥1,500/year. Hosting = free on GitHub Pages.
 
 ---
 
 ## Notes for Future Claude Sessions
+
 - The owner does NOT need to touch code to keep the site fresh — the blog section auto-updates via AJAX
-- If adding new photos: replace placeholder `<img>` src attributes in index.html with real image paths in `images/`
-- Menu items may change seasonally — update the menu section in index.html
-- The anniversary cake section was discontinued — it's included as a historical note in the Info section only if it fits; otherwise omit
-- Always test the language toggle after any text changes
+- All "ブログをご覧ください" text must be clickable links to https://trmyrtille.exblog.jp/
+- Slideshow images go in `images/hero/` folder, named `slide-1.jpg` through `slide-5.jpg`
+- Lunch photos go in `images/lunch/`, cake photos in `images/cake/`, event photos in `images/event/`
+- When real photos arrive from the owner (via LINE), sort them into the correct subfolders
+- Google Maps iframe: search address on Google Maps → Share → Embed a map → copy iframe src → paste into #access section
+- Instagram: when account is created, add link in navbar and footer (placeholder comment already in code)
+- Email forwarding (CafeMyrtille@outlook.jp → smartphone): Outlook Settings → Mail → Forwarding, OR install Outlook app on phone
 - Run `python3 -m http.server 8000` in the project folder to preview locally before pushing to GitHub
+- Always test the language toggle after any text changes

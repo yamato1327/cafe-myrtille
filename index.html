@@ -4,8 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="カフェ・ミルティーユ — 東京都八王子市の隠れ家カフェ。手作りスイーツ、スペシャルティコーヒー、緑豊かなテラス席。" />
-  <meta name="description" lang="en" content="Café Myrtille — A hidden gem house-café in Hachioji, Tokyo. Handmade sweets, specialty coffee, and a lush garden terrace." />
-  <title>Café Myrtille | カフェ・ミルティーユ — Hachioji, Tokyo</title>
+  <title>Café Myrtille | カフェ・ミルティーユ — 八王子</title>
 
   <!-- Bootstrap 5 -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" />
@@ -29,20 +28,20 @@
         <span class="brand-en">Café Myrtille</span>
         <span class="brand-jp">カフェ・ミルティーユ</span>
       </a>
-
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+              aria-controls="navMenu" aria-expanded="false" aria-label="ナビゲーション">
         <span class="navbar-toggler-icon"></span>
       </button>
-
       <div class="collapse navbar-collapse" id="navMenu">
         <ul class="navbar-nav ms-auto align-items-center">
-          <li class="nav-item"><a class="nav-link" href="#about" data-jp="カフェについて" data-en="About">カフェについて</a></li>
-          <li class="nav-item"><a class="nav-link" href="#menu" data-jp="メニュー" data-en="Menu">メニュー</a></li>
-          <li class="nav-item"><a class="nav-link" href="#dog" data-jp="ワンちゃん" data-en="Dog-Friendly">ワンちゃん</a></li>
-          <li class="nav-item"><a class="nav-link" href="#blog" data-jp="ブログ" data-en="Blog">ブログ</a></li>
-          <li class="nav-item"><a class="nav-link" href="#access" data-jp="アクセス" data-en="Access">アクセス</a></li>
-          <li class="nav-item ms-lg-3">
-            <button class="lang-toggle btn btn-sm" id="langToggle">EN / JP</button>
+          <li class="nav-item"><a class="nav-link" href="#menu"    data-jp="メニュー"     data-en="MENU">メニュー</a></li>
+          <li class="nav-item"><a class="nav-link" href="#dog"     data-jp="ワンちゃん"   data-en="DOG">ワンちゃん</a></li>
+          <li class="nav-item"><a class="nav-link" href="#event"   data-jp="イベント"     data-en="EVENT">イベント</a></li>
+          <li class="nav-item"><a class="nav-link" href="#access"  data-jp="アクセス"     data-en="ACCESS">アクセス</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact" data-jp="お問い合わせ" data-en="CONTACT">お問い合わせ</a></li>
+          <li class="nav-item"><a class="nav-link" href="#blog"    data-jp="ブログ"       data-en="BLOG">ブログ</a></li>
+          <li class="nav-item ms-lg-2">
+            <button class="lang-toggle" id="langToggle">EN</button>
           </li>
         </ul>
       </div>
@@ -53,174 +52,186 @@
        HERO
   ============================================================ -->
   <section id="hero">
-    <div class="hero-overlay"></div>
-    <!-- Replace 'images/hero.jpg' with a real cafe photo -->
-    <img src="images/hero.jpg" alt="Café Myrtille interior" class="hero-bg" onerror="this.style.display='none'" />
-    <div class="hero-content text-center">
-      <p class="hero-tagline" data-jp="ゆっくりとした時間を、ここで。" data-en="A place where time slows down.">ゆっくりとした時間を、ここで。</p>
-      <h1 class="hero-title">Café Myrtille</h1>
-      <p class="hero-subtitle" data-jp="カフェ・ミルティーユ" data-en="Hachioji, Tokyo">カフェ・ミルティーユ</p>
-      <div class="hero-badge">
-        <span data-jp="OPEN 11:30〜17:00" data-en="Open 11:30 am – 5:00 pm">OPEN 11:30〜17:00</span>
-        <span class="badge-divider">｜</span>
-        <span data-jp="定休日 日・月・祝" data-en="Closed Sun, Mon & Holidays">定休日 日・月・祝</span>
+
+    <!-- 1. Full-screen hero photo with title overlay -->
+    <div class="hero-fullscreen">
+      <img src="images/patio.jpg" alt="Café Myrtille テラス" class="hero-bg-photo" />
+      <div class="hero-overlay"></div>
+      <div class="hero-title-overlay text-center">
+        <h1 class="hero-title">Café Myrtille</h1>
+        <p class="hero-subtitle" data-jp="カフェ・ミルティーユ" data-en="Hachioji, Tokyo">カフェ・ミルティーユ</p>
       </div>
-      <a href="#about" class="btn hero-btn mt-4" data-jp="もっと見る" data-en="Discover More">もっと見る</a>
     </div>
-    <div class="hero-scroll-indicator">
-      <span></span>
+
+    <!-- 2. Bootstrap 5 Carousel below the hero -->
+    <div id="heroCarousel" class="carousel slide hero-carousel" data-bs-ride="carousel" data-bs-interval="3500">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="images/interior1.jpg" class="d-block w-100 carousel-img" alt="インテリア" />
+        </div>
+        <div class="carousel-item">
+          <img src="images/patio.jpg" class="d-block w-100 carousel-img" alt="テラス" />
+        </div>
+        <div class="carousel-item">
+          <img src="images/tablesetting.jpg" class="d-block w-100 carousel-img" alt="テーブル" />
+        </div>
+        <div class="carousel-item">
+          <img src="images/interior2.jpg" class="d-block w-100 carousel-img" alt="インテリア2" />
+        </div>
+        <div class="carousel-item">
+          <img src="images/house.jpg" class="d-block w-100 carousel-img" alt="外観" />
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">前へ</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">次へ</span>
+      </button>
     </div>
+
   </section>
 
   <!-- ============================================================
        ABOUT
   ============================================================ -->
-  <section id="about" class="section-light">
+  <section id="about" class="section-cream">
     <div class="container">
-      <div class="row align-items-center gy-5">
-        <div class="col-lg-6" data-aos="fade-right">
-          <div class="about-image-grid">
-            <img src="images/interior.jpg" alt="Interior" class="about-img about-img-main" onerror="this.parentElement.classList.add('placeholder-grid')" />
-            <img src="images/terrace.jpg" alt="Terrace" class="about-img about-img-secondary" onerror="this.style.display='none'" />
-          </div>
-        </div>
-        <div class="col-lg-5 offset-lg-1" data-aos="fade-left">
-          <p class="section-label" data-jp="カフェについて" data-en="About">カフェについて</p>
-          <h2 class="section-title" data-jp="ブルーベリーの名を冠した、隠れ家カフェ。" data-en="A hidden house-café named after the blueberry.">ブルーベリーの名を冠した、隠れ家カフェ。</h2>
-          <p class="section-text" data-jp="『myrtille』とはフランス語でブルーベリーの意味。東京・八王子の住宅街に佇む一軒家カフェ、ミルティーユへようこそ。" data-en="'Myrtille' is the French word for blueberry. Nestled in a quiet residential neighbourhood in Hachioji, Tokyo, Café Myrtille is a house-café like no other.">
-            『myrtille』とはフランス語でブルーベリーの意味。東京・八王子の住宅街に佇む一軒家カフェ、ミルティーユへようこそ。
-          </p>
-          <p class="section-text" data-jp="木の温もりに包まれた空間で、手作りのスイーツと厳選されたコーヒー・紅茶をどうぞ。緑あふれるテラス席もご用意しております。" data-en="Warm wooden interiors, handmade seasonal sweets, and carefully sourced coffee and tea await you. Our lush garden terrace is the perfect spot to unwind.">
-            木の温もりに包まれた空間で、手作りのスイーツと厳選されたコーヒー・紅茶をどうぞ。緑あふれるテラス席もご用意しております。
-          </p>
-          <div class="about-hours mt-4">
-            <div class="hours-item">
-              <span class="hours-label" data-jp="ランチタイム" data-en="Lunch">ランチタイム</span>
-              <span class="hours-time">11:30 – 15:00</span>
-            </div>
-            <div class="hours-item">
-              <span class="hours-label" data-jp="ティータイム" data-en="Tea Time">ティータイム</span>
-              <span class="hours-time">14:00 – 17:00</span>
-            </div>
-            <div class="hours-item">
-              <span class="hours-label" data-jp="定休日" data-en="Closed">定休日</span>
-              <span class="hours-time" data-jp="日曜・月曜・祝日" data-en="Sun, Mon & Holidays">日曜・月曜・祝日</span>
-            </div>
-          </div>
-        </div>
+      <div class="about-text" data-aos="fade-up">
+        <p data-jp="はじめまして。「カフェミルティーユ」です。小さなお店ですが、緑に囲まれて、のんびり過ごしていただけるお店です。ランチや自家製ケーキで心地良いひと時をお過ごしください。"
+           data-en="Welcome to Café Myrtille. It is a small café, but you can spend a relaxed time surrounded by greenery. Please enjoy a comfortable time with lunch and our homemade cakes.">
+          はじめまして。「カフェミルティーユ」です。小さなお店ですが、緑に囲まれて、のんびり過ごしていただけるお店です。ランチや自家製ケーキで心地良いひと時をお過ごしください。
+        </p>
       </div>
     </div>
   </section>
 
   <!-- ============================================================
-       MENU
+       LUNCH
   ============================================================ -->
-  <section id="menu" class="section-dark">
+  <section id="menu" class="section-light-cream">
+
     <div class="container">
       <div class="section-header text-center" data-aos="fade-up">
-        <p class="section-label" data-jp="お食事・お飲み物" data-en="Food & Drink">お食事・お飲み物</p>
-        <h2 class="section-title" data-jp="メニュー" data-en="Menu">メニュー</h2>
-        <p class="section-subtitle" data-jp="旬の素材を大切に、心を込めてお作りしております。" data-en="Made with care, using the finest seasonal ingredients.">旬の素材を大切に、心を込めてお作りしております。</p>
+        <h2 class="section-heading">LUNCH</h2>
+        <p class="section-hours">11:30〜15:00</p>
       </div>
+    </div>
 
-      <!-- Lunch -->
-      <div class="menu-category" data-aos="fade-up">
-        <div class="menu-category-header">
-          <h3 data-jp="ランチ" data-en="Lunch">ランチ</h3>
-          <span class="menu-time">11:30 – 15:00</span>
-        </div>
-        <div class="row gy-4">
-          <div class="col-md-6">
-            <div class="menu-card">
-              <div class="menu-card-img-wrap">
-                <img src="images/curry.jpg" alt="Spicy Chicken Curry" onerror="this.parentElement.classList.add('no-img')" />
-              </div>
-              <div class="menu-card-body">
-                <h4 class="menu-item-name" data-jp="スパイシーチキンカレー" data-en="Spicy Chicken Curry">スパイシーチキンカレー</h4>
-                <p class="menu-item-desc" data-jp="サラダ・ドリンク付き" data-en="Served with salad &amp; drink">サラダ・ドリンク付き</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-6">
-            <div class="menu-card">
-              <div class="menu-card-img-wrap">
-                <img src="images/hamburg.jpg" alt="Hamburg Curry" onerror="this.parentElement.classList.add('no-img')" />
-              </div>
-              <div class="menu-card-body">
-                <h4 class="menu-item-name" data-jp="焼きハンバーグカレー" data-en="Grilled Hamburg Curry">焼きハンバーグカレー</h4>
-                <p class="menu-item-desc" data-jp="サラダ・ドリンク付き" data-en="Served with salad &amp; drink">サラダ・ドリンク付き</p>
-              </div>
-            </div>
+    <!-- Photo strip — full width, outside container -->
+    <div class="photo-strip-wrap" data-aos="fade-up">
+      <div class="photo-strip">
+        <img src="images/lunch1.jpg" alt="ランチ1" />
+        <img src="images/lunch2.jpg" alt="ランチ2" />
+        <img src="images/lunch3.jpg" alt="ランチ3" />
+        <img src="images/lunch4.jpg" alt="ランチ4" />
+        <img src="images/lunch5.jpg" alt="ランチ5" />
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="row gy-4 mt-2" data-aos="fade-up">
+        <div class="col-md-6">
+          <div class="menu-col">
+            <h3 class="menu-col-title" data-jp="定番メニュー" data-en="Regular Menu">定番メニュー</h3>
+            <ul class="menu-list">
+              <li data-jp="スパイシーチキンカレー" data-en="Spicy Chicken Curry">スパイシーチキンカレー</li>
+              <li data-jp="焼きハンバーグカレー" data-en="Grilled Hamburg Curry">焼きハンバーグカレー</li>
+            </ul>
           </div>
         </div>
-        <p class="menu-note" data-jp="※ 最新のメニューはブログをご覧ください。" data-en="※ See the blog for our latest seasonal specials.">※ 最新のメニューはブログをご覧ください。</p>
-      </div>
-
-      <!-- Sweets -->
-      <div class="menu-category" data-aos="fade-up">
-        <div class="menu-category-header">
-          <h3 data-jp="スイーツ" data-en="Sweets">スイーツ</h3>
+        <div class="col-md-6">
+          <div class="menu-col">
+            <h3 class="menu-col-title" data-jp="期間限定メニュー" data-en="Seasonal Menu">期間限定メニュー</h3>
+            <ul class="menu-list">
+              <li data-jp="タコライス" data-en="Taco Rice">タコライス</li>
+              <li data-jp="ホタテの軽いクリームライス" data-en="Light Scallop Cream Rice">ホタテの軽いクリームライス</li>
+              <li data-jp="ロールキャベツ" data-en="Cabbage Roll">ロールキャベツ</li>
+            </ul>
+          </div>
         </div>
-        <p class="section-text mb-4" data-jp="旬の素材を使った手作りスイーツをご用意しております。季節ごとに変わるメニューをお楽しみください。" data-en="We prepare handmade sweets using seasonal ingredients. Our menu changes with the seasons — there's always something new to discover.">
-          旬の素材を使った手作りスイーツをご用意しております。季節ごとに変わるメニューをお楽しみください。
+      </div>
+      <div class="menu-notes" data-aos="fade-up">
+        <p class="menu-note" data-jp="※すべてのメニューにドリンクが付きます。" data-en="※ All menu items include a drink.">※すべてのメニューにドリンクが付きます。</p>
+        <p class="menu-note">
+          <span data-jp="※ 最新のメニューは" data-en="※ For the latest menu, see the ">※ 最新のメニューは</span><a href="https://trmyrtille.exblog.jp/" target="_blank" rel="noopener" data-jp="ブログをご覧ください" data-en="blog">ブログをご覧ください</a>。
         </p>
-        <div class="row gy-4">
-          <div class="col-md-4">
-            <div class="menu-card menu-card-sm">
-              <div class="menu-card-img-wrap">
-                <img src="images/chiffon.jpg" alt="Maple Chiffon Cake" onerror="this.parentElement.classList.add('no-img')" />
-              </div>
-              <div class="menu-card-body">
-                <h4 class="menu-item-name" data-jp="メイプルシフォンケーキ" data-en="Maple Chiffon Cake">メイプルシフォンケーキ</h4>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="menu-card menu-card-sm">
-              <div class="menu-card-img-wrap">
-                <img src="images/chocolate-cake.jpg" alt="Seasonal Cake" onerror="this.parentElement.classList.add('no-img')" />
-              </div>
-              <div class="menu-card-body">
-                <h4 class="menu-item-name" data-jp="季節のケーキ" data-en="Seasonal Cake">季節のケーキ</h4>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="menu-card menu-card-sm">
-              <div class="menu-card-img-wrap">
-                <img src="images/cookies.jpg" alt="Snowball Cookies" onerror="this.parentElement.classList.add('no-img')" />
-              </div>
-              <div class="menu-card-body">
-                <h4 class="menu-item-name" data-jp="スノーボウル" data-en="Snow Ball Cookies">スノーボウル</h4>
-              </div>
-            </div>
-          </div>
-        </div>
       </div>
+    </div>
 
-      <!-- Tea Time -->
-      <div class="menu-category" data-aos="fade-up">
-        <div class="menu-category-header">
-          <h3 data-jp="ティータイム" data-en="Tea Time">ティータイム</h3>
-          <span class="menu-time">14:00 – 17:00</span>
-        </div>
-        <div class="row gy-4 align-items-center">
-          <div class="col-md-5">
-            <img src="images/tea.jpg" alt="Tea" class="img-fluid rounded-custom" onerror="this.style.display='none'" />
+  </section>
+
+  <!-- ============================================================
+       CAKE
+  ============================================================ -->
+  <section id="cake" class="section-cream">
+
+    <div class="container">
+      <div class="section-header text-center" data-aos="fade-up">
+        <h2 class="section-heading">CAKE</h2>
+      </div>
+    </div>
+
+    <!-- Photo strip — full width -->
+    <div class="photo-strip-wrap" data-aos="fade-up">
+      <div class="photo-strip">
+        <img src="images/desert1.jpg" alt="ケーキ1" />
+        <img src="images/desert2.jpg" alt="ケーキ2" />
+        <img src="images/desert3.jpg" alt="ケーキ3" />
+        <img src="images/desert4.jpg" alt="ケーキ4" />
+        <img src="images/desert5.jpg" alt="ケーキ5" />
+        <img src="images/desert6.jpg" alt="ケーキ6" />
+      </div>
+    </div>
+
+    <div class="container">
+      <p class="menu-note text-center mt-4" data-aos="fade-up"
+         data-jp="※ 季節に応じた自家製ケーキやデザートをご用意しております。"
+         data-en="※ We offer handmade cakes and desserts that change with the season.">
+        ※ 季節に応じた自家製ケーキやデザートをご用意しております。
+      </p>
+    </div>
+
+  </section>
+
+  <!-- ============================================================
+       DRINK
+  ============================================================ -->
+  <section id="drink" class="section-light-cream">
+    <div class="container">
+      <div class="section-header text-center" data-aos="fade-up">
+        <h2 class="section-heading">DRINK</h2>
+      </div>
+      <div class="row gy-5 align-items-center">
+        <div class="col-md-5" data-aos="fade-right">
+          <div class="drink-photos">
+            <img src="images/drink1.jpg" alt="コーヒー" class="drink-photo" />
+            <img src="images/drink2.jpg" alt="紅茶" class="drink-photo" />
           </div>
-          <div class="col-md-7">
-            <div class="tea-item">
-              <h4 class="tea-label" data-jp="コーヒー" data-en="Coffee">コーヒー</h4>
-              <p data-jp="珈琲工房ホリグチの堀口氏が、世界中の農園から仕入れたニュークロップ（新豆）を使ったスペシャルティコーヒーです。" data-en="Our specialty coffee uses new-crop beans sourced from farms around the world by Mr. Horiguchi of Kohii Kobo Horiguchi — renowned as one of Japan's leading green bean specialists.">
-                珈琲工房ホリグチの堀口氏が、世界中の農園から仕入れたニュークロップ（新豆）を使ったスペシャルティコーヒーです。
-              </p>
-            </div>
-            <div class="tea-item mt-3">
-              <h4 class="tea-label" data-jp="紅茶（ポットサービス）" data-en="Tea (pot service)">紅茶（ポットサービス）</h4>
-              <p data-jp="味わい深く飽きのこないスリランカ産紅茶をポットサービスでご提供しています。ディンブラ、ルフナをご用意しております。" data-en="Rich, deeply flavoured Sri Lankan teas served pot-style. We offer Dimbula and Ruhuna varieties.">
-                味わい深く飽きのこないスリランカ産紅茶をポットサービスでご提供しています。ディンブラ、ルフナをご用意しております。
-              </p>
-            </div>
+        </div>
+        <div class="col-md-6 offset-md-1" data-aos="fade-left">
+          <div class="drink-item">
+            <h3 class="drink-title" data-jp="コーヒー" data-en="Coffee">コーヒー</h3>
+            <p data-jp="生豆のスペシャリストとして有名な堀口氏のお店「堀口珈琲工房」の豆を使用。世界中の農園から収穫されたばかりのニュークロップ（新豆）を買い付けたコーヒーです。"
+               data-en="We use beans from Horiguchi Coffee Roasters, whose owner Mr. Horiguchi is renowned as a specialist in green coffee beans. These are new-crop beans purchased directly from farms around the world.">
+              生豆のスペシャリストとして有名な堀口氏のお店「堀口珈琲工房」の豆を使用。世界中の農園から収穫されたばかりのニュークロップ（新豆）を買い付けたコーヒーです。
+            </p>
+          </div>
+          <div class="drink-item mt-4">
+            <h3 class="drink-title" data-jp="紅茶" data-en="Tea">紅茶</h3>
+            <p data-jp="味わい深く飽きのこないスリランカの紅茶です。ポットサービスでたっぷりお飲みいただけます。"
+               data-en="A rich and satisfying Sri Lankan tea that never gets old. Served pot-style so you can enjoy plenty.">
+              味わい深く飽きのこないスリランカの紅茶です。ポットサービスでたっぷりお飲みいただけます。
+            </p>
           </div>
         </div>
       </div>
@@ -228,81 +239,154 @@
   </section>
 
   <!-- ============================================================
-       DOG-FRIENDLY
+       DOG
   ============================================================ -->
   <section id="dog" class="section-sage">
     <div class="container">
-      <div class="row align-items-center gy-5">
-        <div class="col-lg-6 order-lg-2" data-aos="fade-left">
-          <div class="dog-image-wrap">
-            <img src="images/moko.jpg" alt="Moko the mascot dog" class="dog-img" onerror="this.parentElement.classList.add('dog-placeholder')" />
-            <div class="dog-badge">
-              <span data-jp="看板犬・モコ" data-en="Moko — Our Mascot">看板犬・モコ</span>
+      <div class="section-header text-center" data-aos="fade-up">
+        <h2 class="section-heading">DOG</h2>
+      </div>
+      <div class="text-center" data-aos="fade-up">
+        <div class="dog-frame-wrap">
+          <img src="images/dog.jpg" alt="看板犬・モコ" class="dog-photo" />
+        </div>
+        <p class="dog-text mt-5"
+           data-jp="デッキはワンちゃんOKです。"
+           data-en="Dogs are welcome on the deck!">デッキはワンちゃんOKです。</p>
+        <p class="dog-text"
+           data-jp="お散歩の途中にティータイムはいかがですか？"
+           data-en="How about a teatime break on your walk?">お散歩の途中にティータイムはいかがですか？</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EVENT
+  ============================================================ -->
+  <section id="event" class="section-cream">
+
+    <div class="container">
+      <div class="section-header text-center" data-aos="fade-up">
+        <h2 class="section-heading">EVENT</h2>
+      </div>
+    </div>
+
+    <!-- Photo strip — full width -->
+    <div class="photo-strip-wrap" data-aos="fade-up">
+      <div class="photo-strip">
+        <img src="images/event1.jpg" alt="イベント1" />
+        <img src="images/event2.jpg" alt="イベント2" />
+        <img src="images/event3.jpg" alt="イベント3" />
+        <img src="images/event4.jpg" alt="イベント4" />
+        <img src="images/event5.jpg" alt="イベント5" />
+        <img src="images/event6.jpg" alt="イベント6" />
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="event-text text-center" data-aos="fade-up">
+        <p data-jp="コンサートやフリーマーケットなど、色々なイベントを開催しております。"
+           data-en="We host various events including concerts and flea markets.">
+          コンサートやフリーマーケットなど、色々なイベントを開催しております。
+        </p>
+        <p class="menu-note">
+          <span data-jp="※ 過去のイベントは" data-en="※ For past events, see the ">※ 過去のイベントは</span><a href="https://trmyrtille.exblog.jp/" target="_blank" rel="noopener" data-jp="ブログをご覧ください" data-en="blog">ブログをご覧ください</a>。
+        </p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ============================================================
+       ACCESS
+  ============================================================ -->
+  <section id="access" class="section-light-cream">
+    <div class="container">
+      <div class="section-header text-center" data-aos="fade-up">
+        <h2 class="section-heading">ACCESS</h2>
+      </div>
+      <div class="row gy-5 align-items-start">
+        <div class="col-lg-7" data-aos="fade-right">
+          <div class="map-wrap">
+            <!-- Developer note: Replace the src below with the real Google Maps embed URL.
+                 Search "東京都八王子市大和田町1-14-17" on Google Maps → Share → Embed a map → copy src -->
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3242!2d139.3513!3d35.6499!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6019a7d99d6cbbab%3A0x81e2a3f5e4b2f5e4!2z5p2x5Lqs6YO95YWr546L5biC5aSn5ZKM55Sw55S677yR4oiS77yR77yU4oiS77yR77yX!5e0!3m2!1sja!2sjp!4v1"
+              width="100%" height="420" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Café Myrtille の地図">
+            </iframe>
+          </div>
+        </div>
+        <div class="col-lg-5" data-aos="fade-left">
+          <div class="access-info">
+            <div class="access-block">
+              <h4 class="access-label" data-jp="住所" data-en="Address">住所</h4>
+              <p>東京都八王子市大和田町1-14-17</p>
+              <p class="access-sub">1-14-17 Owadamachi, Hachioji, Tokyo</p>
+            </div>
+            <div class="access-block">
+              <h4 class="access-label" data-jp="電話" data-en="Phone">電話</h4>
+              <p><a href="tel:0426427821">042-642-7821</a></p>
+            </div>
+            <div class="access-block">
+              <h4 class="access-label" data-jp="営業時間" data-en="Hours">営業時間</h4>
+              <p data-jp="11:30〜17:00" data-en="11:30 am – 5:00 pm">11:30〜17:00</p>
+            </div>
+            <div class="access-block">
+              <h4 class="access-label" data-jp="定休日" data-en="Closed">定休日</h4>
+              <p data-jp="日曜・月曜・祝日" data-en="Sundays, Mondays &amp; Public Holidays">日曜・月曜・祝日</p>
+            </div>
+            <div class="access-block">
+              <h4 class="access-label" data-jp="駐車場" data-en="Parking">駐車場</h4>
+              <p data-jp="1台分" data-en="1 space available">1台分</p>
             </div>
           </div>
         </div>
-        <div class="col-lg-5 order-lg-1" data-aos="fade-right">
-          <p class="section-label" data-jp="ワンちゃん歓迎" data-en="Dog-Friendly">ワンちゃん歓迎</p>
-          <h2 class="section-title" data-jp="テラスはワンちゃんOK！" data-en="Dogs welcome on our terrace!">テラスはワンちゃんOK！</h2>
-          <p class="section-text" data-jp="お散歩の途中に、テラス席でティータイムはいかがですか？緑に囲まれた気持ちのいいデッキで、大切な家族と一緒にのんびりとお過ごしください。" data-en="Why not stop by for tea on your walk? Our garden terrace is a calm, leafy spot where your four-legged family members are very welcome to join you.">
-            お散歩の途中に、テラス席でティータイムはいかがですか？緑に囲まれた気持ちのいいデッキで、大切な家族と一緒にのんびりとお過ごしください。
-          </p>
-          <p class="section-text" data-jp="当カフェのマスコット犬、トイプードルの「モコ」がお出迎えします。" data-en="You may also be greeted by our beloved mascot, Moko — a friendly toy poodle.">
-            当カフェのマスコット犬、トイプードルの「モコ」がお出迎えします。
-          </p>
-          <div class="paw-note mt-3">
-            <span>🐾</span>
-            <span data-jp="テラス席のみペット同伴可" data-en="Pets welcome on the terrace only">テラス席のみペット同伴可</span>
-          </div>
-        </div>
       </div>
     </div>
   </section>
 
   <!-- ============================================================
-       INFO / EVENTS
+       CONTACT
   ============================================================ -->
-  <section id="info" class="section-light">
+  <section id="contact" class="section-cream">
     <div class="container">
       <div class="section-header text-center" data-aos="fade-up">
-        <p class="section-label" data-jp="イベント・特別情報" data-en="Events & Info">イベント・特別情報</p>
-        <h2 class="section-title" data-jp="特別なひととき" data-en="Special Moments">特別なひととき</h2>
+        <h2 class="section-heading">CONTACT</h2>
       </div>
-      <div class="row gy-4 justify-content-center">
-        <div class="col-md-6 col-lg-5" data-aos="fade-up" data-aos-delay="100">
-          <div class="info-card">
-            <div class="info-card-icon">🎻</div>
-            <h3 class="info-card-title" data-jp="コンサート" data-en="Concerts">コンサート</h3>
-            <p data-jp="オープン記念日やクリスマスなどの特別な日に、バイオリンなどのコンサートやイベントを開催しております。最新情報はブログをご覧ください。" data-en="On special occasions such as our anniversary and Christmas, we host intimate concerts featuring violin and other live music. Check the blog for upcoming events.">
-              オープン記念日やクリスマスなどの特別な日に、バイオリンなどのコンサートやイベントを開催しております。最新情報はブログをご覧ください。
-            </p>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-5" data-aos="fade-up" data-aos-delay="200">
-          <div class="info-card">
-            <div class="info-card-icon">🫖</div>
-            <h3 class="info-card-title" data-jp="お茶のお土産" data-en="Tea to Take Home">お茶のお土産</h3>
-            <p data-jp="スリランカ産紅茶（ディンブラ・ルフナ）のリーフティーをお求めいただけます。ご自宅でもカフェの味をお楽しみください。" data-en="Take the flavours of the café home with you — our Sri Lankan loose-leaf teas (Dimbula &amp; Ruhuna) are available to purchase.">
-              スリランカ産紅茶（ディンブラ・ルフナ）のリーフティーをお求めいただけます。ご自宅でもカフェの味をお楽しみください。
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       GALLERY
-  ============================================================ -->
-  <section id="gallery" class="section-gallery">
-    <div class="container-fluid px-0">
-      <div class="gallery-grid">
-        <div class="gallery-item" data-aos="fade-in"><img src="images/gallery-1.jpg" alt="Café interior" onerror="this.parentElement.classList.add('gallery-placeholder')" /></div>
-        <div class="gallery-item" data-aos="fade-in" data-aos-delay="50"><img src="images/gallery-2.jpg" alt="Sweets" onerror="this.parentElement.classList.add('gallery-placeholder')" /></div>
-        <div class="gallery-item" data-aos="fade-in" data-aos-delay="100"><img src="images/gallery-3.jpg" alt="Terrace" onerror="this.parentElement.classList.add('gallery-placeholder')" /></div>
-        <div class="gallery-item" data-aos="fade-in" data-aos-delay="150"><img src="images/gallery-4.jpg" alt="Coffee" onerror="this.parentElement.classList.add('gallery-placeholder')" /></div>
-        <div class="gallery-item" data-aos="fade-in" data-aos-delay="200"><img src="images/gallery-5.jpg" alt="Exterior" onerror="this.parentElement.classList.add('gallery-placeholder')" /></div>
-        <div class="gallery-item" data-aos="fade-in" data-aos-delay="250"><img src="images/gallery-6.jpg" alt="Garden" onerror="this.parentElement.classList.add('gallery-placeholder')" /></div>
+      <div class="contact-wrap" data-aos="fade-up">
+        <table class="contact-table">
+          <tbody>
+            <tr>
+              <th data-jp="営業時間" data-en="Hours">営業時間</th>
+              <td data-jp="11:30〜17:00" data-en="11:30 am – 5:00 pm">11:30〜17:00</td>
+            </tr>
+            <tr>
+              <th data-jp="住所" data-en="Address">住所</th>
+              <td>東京都八王子市大和田町１－１４－１７</td>
+            </tr>
+            <tr>
+              <th>TEL</th>
+              <td><a href="tel:0426427821">042-642-7821</a></td>
+            </tr>
+            <tr>
+              <th>EMAIL</th>
+              <td><a href="mailto:CafeMyrtille@outlook.jp">CafeMyrtille@outlook.jp</a></td>
+            </tr>
+            <tr>
+              <th data-jp="駐車場" data-en="Parking">駐車場</th>
+              <td data-jp="1台分" data-en="1 space available">1台分</td>
+            </tr>
+            <tr>
+              <th data-jp="定休日" data-en="Closed">定休日</th>
+              <td data-jp="日・月・祝日" data-en="Sun, Mon &amp; Public Holidays">日・月・祝日</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="menu-note text-center mt-4">
+          <span data-jp="臨時休業する事がありますので" data-en="For temporary closure announcements, see the ">臨時休業する事がありますので</span><a href="https://trmyrtille.exblog.jp/" target="_blank" rel="noopener" data-jp="ブログをご覧ください" data-en="blog">ブログをご覧ください</a>。
+        </p>
       </div>
     </div>
   </section>
@@ -310,17 +394,13 @@
   <!-- ============================================================
        BLOG
   ============================================================ -->
-  <section id="blog" class="section-dark">
+  <section id="blog" class="section-light-cream">
     <div class="container">
       <div class="section-header text-center" data-aos="fade-up">
-        <p class="section-label" data-jp="最新情報" data-en="Latest News">最新情報</p>
-        <h2 class="section-title" data-jp="ブログ" data-en="Blog">ブログ</h2>
-        <p class="section-subtitle" data-jp="カフェの日常、旬のメニュー、イベントのお知らせなどをお届けしています。" data-en="Daily life, seasonal menus, and event announcements from the café.">
-          カフェの日常、旬のメニュー、イベントのお知らせなどをお届けしています。
-        </p>
+        <h2 class="section-heading">BLOG</h2>
       </div>
 
-      <!-- Blog posts injected here by blog-feed.js -->
+      <!-- Blog cards injected by blog-feed.js -->
       <div id="blog-posts" class="row gy-4">
         <div class="col-12 text-center blog-loading">
           <div class="spinner"></div>
@@ -329,64 +409,9 @@
       </div>
 
       <div class="text-center mt-5" data-aos="fade-up">
-        <a href="https://trmyrtille.exblog.jp/" target="_blank" rel="noopener" class="btn btn-outline-custom" data-jp="ブログをすべて見る →" data-en="View all posts →">ブログをすべて見る →</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       ACCESS
-  ============================================================ -->
-  <section id="access" class="section-light">
-    <div class="container">
-      <div class="section-header text-center" data-aos="fade-up">
-        <p class="section-label" data-jp="アクセス・場所" data-en="Getting Here">アクセス・場所</p>
-        <h2 class="section-title" data-jp="アクセス" data-en="Access">アクセス</h2>
-      </div>
-      <div class="row gy-5 align-items-start">
-        <!-- Map -->
-        <div class="col-lg-7" data-aos="fade-right">
-          <div class="map-wrap">
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3242.2!2d139.35!3d35.65!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z5p2x5Lqs6YO95YWr546L5biC5aSn5ZKM55Sw55S677yR77yR77yU77yR77yX!5e0!3m2!1sja!2sjp!4v1234567890"
-              width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
-              title="Café Myrtille Map">
-            </iframe>
-            <!-- Note for developer: Replace the iframe src above with the real Google Maps embed URL
-                 Search "東京都八王子市大和田町1-14-17" on Google Maps, click Share → Embed a map, copy the src -->
-          </div>
-        </div>
-        <!-- Info -->
-        <div class="col-lg-5" data-aos="fade-left">
-          <div class="access-info">
-            <div class="access-block">
-              <h4 data-jp="住所" data-en="Address">住所</h4>
-              <p>東京都八王子市大和田町1-14-17</p>
-              <p class="access-en-note">1-14-17 Owadamachi, Hachioji, Tokyo</p>
-            </div>
-            <div class="access-block">
-              <h4 data-jp="電話・FAX" data-en="Phone / Fax">電話・FAX</h4>
-              <p><a href="tel:0426427821">042-642-7821</a></p>
-            </div>
-            <div class="access-block">
-              <h4 data-jp="営業時間" data-en="Hours">営業時間</h4>
-              <p data-jp="AM 11:30 〜 PM 5:00" data-en="11:30 am – 5:00 pm">AM 11:30 〜 PM 5:00</p>
-              <p class="access-closed" data-jp="定休日：日曜・月曜・祝日" data-en="Closed: Sundays, Mondays &amp; Public Holidays">定休日：日曜・月曜・祝日</p>
-            </div>
-            <div class="access-block">
-              <h4 data-jp="電車・バスでお越しの方" data-en="By Train &amp; Bus">電車・バスでお越しの方</h4>
-              <p data-jp="JR八王子駅北口・京王八王子駅西口より、豊田・日野駅行きバスにて約10分。「大和田2丁目」バス停下車、徒歩2分。" data-en="From JR Hachioji Station (North Exit) or Keio Hachioji Station (West Exit), take a bus toward Toyota/Hino Station. Exit at the 'Owada 2-chome' stop and walk 2 minutes.">
-                JR八王子駅北口・京王八王子駅西口より、豊田・日野駅行きバスにて約10分。「大和田2丁目」バス停下車、徒歩2分。
-              </p>
-            </div>
-            <div class="access-block">
-              <h4 data-jp="お車でお越しの方" data-en="By Car">お車でお越しの方</h4>
-              <p data-jp="中央自動車道・八王子IC第1出口を出て、16号バイパスを横浜方面へ直進。トヨタ自動車を目印に左折してください。" data-en="Exit Hachioji IC on the Chuo Expressway (Exit 1) and head straight on Route 16 toward Yokohama. Turn left at the Toyota dealership.">
-                中央自動車道・八王子IC第1出口を出て、16号バイパスを横浜方面へ直進。トヨタ自動車を目印に左折してください。
-              </p>
-            </div>
-          </div>
-        </div>
+        <a href="https://trmyrtille.exblog.jp/" target="_blank" rel="noopener"
+           class="btn-outline-custom"
+           data-jp="ブログをすべて見る →" data-en="View all posts →">ブログをすべて見る →</a>
       </div>
     </div>
   </section>
@@ -396,27 +421,21 @@
   ============================================================ -->
   <footer id="footer">
     <div class="container">
-      <div class="footer-top row gy-4">
+      <div class="row gy-4 footer-body">
         <div class="col-md-4">
-          <p class="footer-brand">Café Myrtille</p>
-          <p class="footer-brand-jp">カフェ・ミルティーユ</p>
-          <p class="footer-tagline" data-jp="ゆっくりとした時間を、ここで。" data-en="A place where time slows down.">ゆっくりとした時間を、ここで。</p>
+          <p class="footer-name">Café Myrtille</p>
+          <p class="footer-name-jp">カフェ・ミルティーユ</p>
         </div>
         <div class="col-md-4">
-          <h5 data-jp="営業案内" data-en="Hours">営業案内</h5>
-          <p data-jp="OPEN 11:30 〜 17:00" data-en="Open 11:30 am – 5:00 pm">OPEN 11:30 〜 17:00</p>
-          <p data-jp="定休日：日曜・月曜・祝日" data-en="Closed: Sun, Mon &amp; Holidays">定休日：日曜・月曜・祝日</p>
-          <p><a href="tel:0426427821">TEL 042-642-7821</a></p>
+          <p data-jp="営業時間: 11:30〜17:00" data-en="Hours: 11:30 am – 5:00 pm">営業時間: 11:30〜17:00</p>
+          <p data-jp="定休日: 日・月・祝日" data-en="Closed: Sun, Mon &amp; Holidays">定休日: 日・月・祝日</p>
+          <p><a href="tel:0426427821">TEL: 042-642-7821</a></p>
         </div>
         <div class="col-md-4">
-          <h5 data-jp="リンク" data-en="Links">リンク</h5>
-          <ul class="footer-links">
-            <li><a href="#about" data-jp="カフェについて" data-en="About">カフェについて</a></li>
-            <li><a href="#menu" data-jp="メニュー" data-en="Menu">メニュー</a></li>
-            <li><a href="#dog" data-jp="ワンちゃんOK" data-en="Dog-Friendly">ワンちゃんOK</a></li>
-            <li><a href="https://trmyrtille.exblog.jp/" target="_blank" rel="noopener" data-jp="ブログ（外部）" data-en="Blog (external)">ブログ（外部）</a></li>
-            <li><a href="#access" data-jp="アクセス" data-en="Access">アクセス</a></li>
-          </ul>
+          <p><a href="https://trmyrtille.exblog.jp/" target="_blank" rel="noopener"
+                data-jp="ブログ →" data-en="Blog →">ブログ →</a></p>
+          <!-- Instagram: add link here when account is created -->
+          <!-- <a href="https://www.instagram.com/HANDLE" target="_blank" rel="noopener">Instagram</a> -->
         </div>
       </div>
       <div class="footer-bottom">
@@ -429,13 +448,9 @@
   <!-- ============================================================
        SCRIPTS
   ============================================================ -->
-  <!-- Bootstrap 5 JS -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
-  <!-- jQuery -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-  <!-- AOS -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
-  <!-- Custom Scripts -->
   <script src="js/main.js"></script>
   <script src="js/blog-feed.js"></script>
 </body>
